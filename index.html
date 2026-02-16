@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Card Flex - Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 min-h-screen flex items-center justify-center p-6">
+    <div class="max-w-sm w-full">
+      <article class="bg-white rounded-2xl shadow-lg overflow-hidden transform transition-transform hover:scale-105">
+        <!-- Imagen (encabezado) -->
+        <div
+          class="h-44 bg-cover bg-center"
+          style="background-image: url('https://static.vecteezy.com/system/resources/previews/001/882/528/non_2x/beautiful-landscape-pine-forest-with-mesmerizing-mountain-views-free-vector.jpg');"
+        ></div>
+
+        <!-- Contenido: uso de Flex (column + filas) -->
+        <div class="p-6 flex flex-col gap-4">
+          <!-- Header: título + meta (fila con justify-between) -->
+          <div class="flex items-start justify-between">
+            <h3 class="text-lg font-semibold text-gray-800">Red Heaven</h3>
+            <span class="text-sm text-gray-500">February 2026</span>
+          </div>
+
+          <!-- Descripción (ocupa todo el ancho) -->
+          <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatibus quia, nulla! Maiores et perferendis eaque, exercitationem praesentium nihil.</p>
+
+          <!-- Footer: tags + acciones (fila con flex-wrap y gap) -->
+          <div class="flex items-center justify-between">
+            <div class="flex gap-2 flex-wrap">
+              <span class="bg-red-100 text-red-700 text-xs font-medium px-3 py-1 rounded-full">#tailwind</span>
+              <span class="bg-red-100 text-red-700 text-xs font-medium px-3 py-1 rounded-full">#frontendeverything</span>
+            </div>
+            <button class="ml-4 bg-red-500 text-white text-sm px-3 py-1 rounded-lg shadow-sm hover:bg-red-600">Ver</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>
